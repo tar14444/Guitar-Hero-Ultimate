@@ -1,2 +1,44 @@
-# Guitar-Hero-Ultimate
-Guitar Hero Ultimate brings the Guitar Hero series together in one Windows launcher, with native gameplay and Steam-powered online multiplayer and co-op Career in supported titles.
+<p align="center">
+  <img src="assets/ghu-logo.png" alt="Guitar Hero Ultimate logo" width="220">
+</p>
+
+<h1 align="center">Guitar Hero Ultimate</h1>
+
+<p align="center"><strong>One launcher, all the games.</strong></p>
+
+<p align="center">
+  <a href="https://github.com/tar14444/Guitar-Hero-Ultimate/releases/latest/download/GuitarHeroUltimate-Latest.zip"><strong>Download for Windows</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/tar14444/Guitar-Hero-Ultimate/releases/latest">Latest release and updates</a>
+</p>
+
+Guitar Hero Ultimate brings the Guitar Hero series together in one Windows launcher, with native gameplay, shared controls, achievement tracking, and Steam-powered multiplayer and co-op Career where supported.
+
+## Get started
+
+1. Download and extract the full launcher ZIP.
+2. Open `GuitarHeroLauncher.exe` and choose a game.
+3. Put your own supported game disc images in the `ISOs` folder or choose **Locate ISO** for each game.
+4. Keep Steam running for online play. Everyone in the session should use the same launcher version.
+
+The download includes the launcher and its runtimes. Bring your own game disc images.
+
+## Update an existing install
+
+Open **Settings → Updates** to check for a new version. The launcher uses the smaller patch when your installed build matches and chooses the full updater otherwise. Your games, saves, and settings stay in place.
+
+If your launcher predates the Updates section, use the matching **QuickUpdate** on the [latest release page](https://github.com/tar14444/Guitar-Hero-Ultimate/releases/latest), or use the full updater for older versions.
+
+## Games in the current launcher
+
+| Collection | Games |
+| --- | --- |
+| Main games | Guitar Hero, Guitar Hero II, Guitar Hero 5, Guitar Hero: Warriors of Rock |
+| Expansion games | Guitar Hero Encore: Rocks the 80s, Guitar Hero: Smash Hits, Band Hero |
+| Band-centric games | Guitar Hero: Aerosmith, Guitar Hero: Metallica, Guitar Hero: Van Halen |
+
+Online modes vary by game.
+
+## Report an issue
+
+Open a [GitHub issue](https://github.com/tar14444/Guitar-Hero-Ultimate/issues) with the game, launcher version, and steps to reproduce it. For an online issue, include the mode and whether you hosted or joined.
