@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="assets/ghu-logo.png" alt="Guitar Hero Ultimate logo" width="220">
+  <img src="assets/ghu-logo.png" alt="Guitar Hero Ultimate" width="300">
 </p>
-
-<h1 align="center">Guitar Hero Ultimate</h1>
 
 <p align="center"><strong>One launcher, all the games.</strong></p>
 
