@@ -40,3 +40,13 @@ Online modes vary by game.
 ## Report an issue
 
 Open a [GitHub issue](https://github.com/tar14444/Guitar-Hero-Ultimate/issues) with the game, launcher version, and steps to reproduce it. For an online issue, include the mode and whether you hosted or joined.
+
+## Credits
+
+Based on Guitar Dream Engine, https://github.com/mbracali/prj-gd-engine
+
+The [latest release](https://github.com/tar14444/Guitar-Hero-Ultimate/releases/latest) includes the full modified engine source and license terms.
+
+Native recompilations are based on the work of Gustavo Garcia (ElGuslml) and the ReXGlue contributors.
+
+Steam networking helper copyright Tom Clay, with portions from the Xenia project.
