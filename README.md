@@ -12,6 +12,8 @@
 
 Guitar Highways Online is an independent Windows launcher for the Guitar Hero games, with native gameplay, shared controls, achievement tracking, and Steam-powered multiplayer and co-op Career where supported.
 
+Guitar Highways Online is an independent fan project and isn't affiliated with Activision.
+
 ## Get started
 
 1. Download and extract the full launcher ZIP.
